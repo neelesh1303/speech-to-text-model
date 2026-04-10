@@ -1,12 +1,7 @@
-# React + Vite
+An AI-based web application designed to reduce the communication gap between hearing-impaired individuals and others. The system enables real-time conversion of sign language gestures into readable text using a webcam, and also converts typed text into corresponding sign language animations, making two-way communication more accessible and inclusive.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The application uses computer vision and machine learning techniques to detect hand gestures. Tools like OpenCV and MediaPipe are used for hand tracking, while a trained model interprets gestures and converts them into text. For the reverse process, user input text is broken down into words and mapped to sign representations, allowing users to visually understand the signs.
 
-Currently, two official plugins are available:
+Built using web technologies such as HTML, CSS, and JavaScript (with a Python or Node.js backend), the project offers a simple and intuitive interface. Users can easily interact with the system by enabling their camera for gesture detection or typing text for sign output.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project can be used as an assistive communication tool, an educational platform for learning sign language, and a step toward more inclusive digital solutions. Future improvements include better accuracy, support for full sentence structures, and multi-language compatibility.
